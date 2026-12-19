@@ -1,0 +1,8 @@
+*.sqlite*
+node_modules/
+.gradle/
+**/build/
+**/bin/
+**/obj/
+.env
+local.properties
